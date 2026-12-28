@@ -1,0 +1,10 @@
+name,email
+Asha Rao,asha.rao@example.com
+Ravi Kumar,ravi.kumar@example.com
+Meera Nair,meera.nair@example.com
+Kiran Patil,kiran.patil@example.com
+Divya Shetty,divya.shetty@example.com
+Arjun Menon,arjun.menon@example.com
+Bad Row,not-an-email
+,missing.name@example.com
+Asha Rao Duplicate,asha.rao@example.com
